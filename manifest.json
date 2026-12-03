@@ -1,0 +1,16 @@
+{
+  "name": "Control87 — Moto G15 Edition",
+  "short_name": "Control87",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0c0f",
+  "theme_color": "#0b0c0f",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
